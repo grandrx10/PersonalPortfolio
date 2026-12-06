@@ -232,23 +232,4 @@ export const projects = [
     demoUrl: 'https://www.youtube.com/live/mZT_RHlAO7U?t=10762',
     repoUrl: 'https://github.com/grandrx10/UTMIST-AI2',
   },
-  {
-    title: "Vizzy's Cafe — Dungeon Cafe Delivery",
-    description:
-      "A multiplayer Discord RPG bot built on discord.js v14. You are an adventurer hired by Vizzy's Cafe — a shop operating at every depth of a dungeon — to descend, fight through encounters, and deliver food to the deep. Death is permanent: when a character dies, it is gone.",
-    details: [
-      'Two-layer progression: a permanent player account holds gold, a vault, a rolled ability collection, and a reincarnation count, while each mortal character holds stats, inventory, equipped abilities, and a dungeon position — and is deleted on death.',
-      'Daily ability roll picks a rarity by weight (common → legendary), and every 5 reincarnations adds +1 to the legendary weight (capped at +5), so persistent players gradually improve their odds. Characters equip up to 4 abilities, chosen at reincarnation.',
-      'Real-time timed activities gate progression: working the cafe, lifting and cardio at the gym, and studying at the library each take an hour, and descending a dungeon floor takes 12 hours — a character can only be doing one at a time.',
-      'Turn-based combat with encounters generated per floor against a Challenge Rating budget: combat, dark passages (damage everyone without a torch), and chests. Parties vote Fight / Hide / Flee, turn order sorts by Agility, and a party wipe permanently kills every member.',
-      'Damage model reduces raw damage by defense but never below half — applyDefense(raw, def) = max(raw - def, ceil(raw / 2)) — with durability-based items that break when depleted.',
-      'Per-floor markets with demand multipliers: selling an item nudges its price down and demand recovers a little each day, and buy/sell prices scale with the floor multiplier.',
-      'Parties of up to 4 share a floor, descend together, vote in combat, and split gold and loot; invites are button-based with a 1-minute expiry and lead can be transferred.',
-      'Content is auto-discovered — dropping a new file into the abilities, items, enemies, or commands folders registers it on next start — and persistence is plain JSON files behind a lightweight migration layer that keeps older saves forward-compatible.',
-    ],
-    tags: ['JavaScript', 'discord.js', 'Node.js', 'Game Design'],
-    liveUrl: '',
-    image: '/images/Vizzy.webp',
-    repoUrl: 'https://github.com/grandrx10/Vizzy-s-Cafe',
-  },
 ]
