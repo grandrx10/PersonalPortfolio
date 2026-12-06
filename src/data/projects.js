@@ -11,6 +11,44 @@
 // ─────────────────────────────────────────────────────────────────────────
 export const projects = [
   {
+    title: 'Sudden Mage Encounter',
+    date: 'November 2026',
+    description:
+      'An online free-for-all wizard duel built in Unity 6, set in fully destructible voxel arenas. Players build a hand of spell cards across 16 elements — Flame, Arcane, Wind, Water, Tarot, Necromancy, Hex, Pantheon and more — and blast, warp and carve the terrain to be the last mage standing.',
+    details: [
+      '100+ spell cards across 16 elements, from Fireballs and Tsunamis to the full Tarot Major Arcana, Necromantic hordes, Hexes, Pantheon gods, and weapon cards like hammers, swords and guns.',
+      'Server-authoritative multiplayer over Netcode for GameObjects: the server decides what every spell does and broadcasts an ordered op stream that every peer applies in the same order, with voxel edits sent as integer cells so the destructible world never desyncs. Debris and effects stay client-side.',
+      'Custom voxel engine at 0.25 m resolution — chunked meshing, baked arena data, and physics debris that splits off when terrain is destroyed — across five arenas (Green Plains, Highscraper, Skyland, Understation, Volcano Domain) with map hazards.',
+      '"What\'s drawn is what it does": a single constant drives both each spell\'s visual size and its gameplay radius, so nothing visible extends past its hitbox.',
+      'Cartoony, fully outlined art style: flat unlit HDR glow with bloom instead of particles, inverted-hull ink outlines on every shape, and punchy shrink-not-fade bursts with camera shake. Ragdoll knockback and procedural casting gestures.',
+      'Cosmetic crates and a wardrobe, a practice mode with test dummies, and a custom launcher that auto-updates players to the latest GitHub release, with lobbies separated per game version.',
+    ],
+    tags: ['Unity 6', 'C#', 'Netcode for GameObjects', 'URP', 'Voxels', 'Multiplayer'],
+    image: '/images/sme.jpg',
+    liveUrl: 'https://recnats.itch.io/sme',
+    demoUrl: 'https://youtu.be/pYGkVZz5I6k?si=OvuFWsujELefibjO',
+    repoUrl: 'https://github.com/grandrx10/SME',
+  },
+  {
+    title: 'The Last Chromatist',
+    date: 'October 2026',
+    description:
+      'A top-down, boss-rush action game built in Unity 6 with a stark two-tone neo-noir look. Fight through five levels with a rotating arsenal of living blades, and when you die, return to the Afterworld to spend the Chroma you earned on new weapons before trying again.',
+    details: [
+      'Seven collectible blades, each a character with its own weapon and secondary ability: Luna\'s longsword, Rose\'s rapier marks, Sage\'s lotus scepter, Blue\'s banjo notes, Lavender\'s longbow bubbles, Amber\'s axe slam, and Scarlett\'s scythe rift. Blades orbit the player on a shared clock and rotate in and out on cooldown.',
+      'Five multi-phase bosses — the Hammer, the Witch, the Puppeteer, the Chromatist (with a wall-running final phase) and Luna — built from 45+ composable attack patterns such as rune-blink teleports, sweeping lasers, potion pools, earth ripples and puppet strings. Phases can\'t be skipped: each must start an attack before damage carries into the next.',
+      'Death loop: dying sends you to the Afterworld, a hub where Chroma earned from level exits buys and upgrades blades through a skill tree, with a loadout station and testing grounds to try them out.',
+      'Custom URP render feature for the neo-noir look: a fullscreen pass draws screen-space outlines from depth/normals and crushes the image to two tones before URP\'s bloom, so crushed whites produce a clean, hot glow on the blades. Also a darkness pass that blacks out everything except chosen renderers.',
+      'Enemy AI with detection, dormant states and per-attack movement, death ragdolls, per-weapon kill effects, impact frames, damage numbers, and a camera occlusion system that cuts a hole around the player.',
+      'Editor tooling for the levels: a level geometry optimizer that shares duplicate ProBuilder meshes and marks static geometry, plus skinned-mesh baking and rebinding tools.',
+    ],
+    tags: ['Unity 6', 'C#', 'URP', 'Shaders', 'Game Design'],
+    image: '/images/last-chromatist.jpg',
+    liveUrl: 'https://recnats.itch.io/the-last-chromatist',
+    demoUrl: 'https://youtu.be/oYfKxjMzSK4?si=1ANP4kWzf3VUzhjM',
+    repoUrl: 'https://github.com/grandrx10/chromatist',
+  },
+  {
     title: 'Tavern Chat',
     description:
       'A social web app where users gather in themed tavern rooms to chat, hang out on live voice, and vote on a shared YouTube music queue — complete with pixel-character avatars and a turn-based multiplayer billiards minigame, Wizard Pool.',
